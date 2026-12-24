@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w29-xiaoman-doors-m9-d70pro-2026/sitemap.xml
